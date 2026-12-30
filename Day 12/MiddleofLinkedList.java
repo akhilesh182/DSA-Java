@@ -1,14 +1,14 @@
 
-class Node {
+// class Node {
 
-    int data;
-    Node next;
+//     int data;
+//     Node next;
 
-    Node(int x) {
-        data = x;
-        next = null;
-    }
-}
+//     Node(int x) {
+//         data = x;
+//         next = null;
+//     }
+// }
 
 class Solution {
 
